@@ -8,13 +8,15 @@
 
 | Categoria | Tecnologias & Ferramentas |
 | :--- | :--- |
-| **Linguagens** | `Java` `Python` `JavaScript` `HTML` |
-| **Backend & Frameworks** | `Spring Boot` `APIs RESTful` `Spring Security` `Spring Framework` `Spring Data` |
-| **Bancos de Dados** | `PostgreSQL` `H2 Database` `NoSQL` `Cloud DB` |
-| **Ferramentas & Testes** | `Git` `GitHub` `Postman` |
+| **Linguagens** | `Java` `Python` |
+| **Backend & Frameworks** | `Spring Boot` `Spring Framework` `Spring Cloud` `Spring Security` `Spring Data` `APIs RESTful` |
+| **Arquitetura & Comunicação** | `Microservices` `API Gateway` `Service Discovery` `Mensageria` `Comunicação entre Microsserviços` |
+| **Bancos de Dados** | `PostgreSQL` `H2 Database` `SQL` `Cloud Database` |
+| **DevOps & Cloud** | `Docker` `CI/CD` `GitHub Actions` |
+| **Testes de Software** | `JUnit 5` `Testes Unitários` `Postman` |
+| **Ferramentas & Versionamento** | `Git` `GitHub` `Postman` |
 | **Frontend & UI** | `JavaFX` `HTML5` `CSS3` |
-| **Conceitos** | `POO` `Lógica de Programação` `Estrutura de Dados` |
-
+| **Conceitos & Boas Práticas** | `POO` `SOLID` `Clean Code` `Lógica de Programação` `Estrutura de Dados` `Metodologia Agéis |
 ---
 
 ### 🚀 Projetos em Destaque
