@@ -16,40 +16,6 @@
 | **Testes de Software** | `JUnit 5` `Testes Unitários` `Postman` |
 | **Ferramentas & Versionamento** | `Git` `GitHub` `Postman` |
 | **Frontend & UI** | `JavaFX` `HTML5` `CSS3` |
-| **Conceitos & Boas Práticas** | `POO` `SOLID` `Clean Code` `Lógica de Programação` `Estrutura de Dados` `Metodologia Agéis |
----
-
-### 🚀 Projetos em Destaque
-
-#### 📦 [Gerenciador de Estoque](https://github.com/DevJaa1/GerenciadorEstoque)
-
-> Sistema de gerenciamento de estoque em desenvolvimento e implementação para uma **farmácia veterinária**, desenvolvido com Java e Spring Boot, utilizando arquitetura de microsserviços (Microservices Architecture). O projeto tem como objetivo otimizar o controle e a organização dos processos internos do estabelecimento, oferecendo uma solução para o gerenciamento de produtos, fornecedores, usuários e movimentações de estoque.
-
-- **Arquitetura de Microsserviços:** Estrutura distribuída composta por serviços independentes, organizados de acordo com suas responsabilidades de negócio.
-- **API Gateway:** Ponto central de entrada da aplicação, responsável pelo roteamento e direcionamento das requisições aos microsserviços.
-- **Service Discovery:** Servidor de descoberta responsável pelo registro e localização dinâmica dos microsserviços.
-- **Microsserviços de Negócio:** Separação das funcionalidades em serviços específicos para gerenciamento de usuários, produtos e fornecedores.
-- **Aplicação no Segmento Veterinário:** Solução desenvolvida para atender às necessidades operacionais de uma farmácia veterinária, com foco na organização e no controle de estoque.
-- **Tecnologias:** `Java` `Spring Boot` `Spring Cloud` `API Gateway` `Eureka Discovery Server` `Microservices` `REST APIs` `Git` `GitHub`
----
-# Olá, eu sou o João Pedro 👋
-
-### Estudante de Engenharia de Software | Desenvolvedor Backend Java Júnior
-
----
-
-### 🛠️ Competências Técnicas
-
-| Categoria | Tecnologias & Ferramentas |
-| :--- | :--- |
-| **Linguagens** | `Java` `Python` |
-| **Backend & Frameworks** | `Spring Boot` `Spring Framework` `Spring Cloud` `Spring Security` `Spring Data` `APIs RESTful` |
-| **Arquitetura & Comunicação** | `Microservices` `API Gateway` `Service Discovery` `Mensageria` `Comunicação entre Microsserviços` |
-| **Bancos de Dados** | `PostgreSQL` `H2 Database` `SQL` `Cloud Database` |
-| **DevOps & Cloud** | `Docker` `CI/CD` `GitHub Actions` |
-| **Testes de Software** | `JUnit 5` `Testes Unitários` `Postman` |
-| **Ferramentas & Versionamento** | `Git` `GitHub` `Postman` |
-| **Frontend & UI** | `JavaFX` `HTML5` `CSS3` |
 | **Conceitos & Boas Práticas** | `POO` `SOLID` `Clean Code` `Lógica de Programação` `Estrutura de Dados` `Metodologias Ágeis` |
 
 ---
