@@ -37,7 +37,7 @@
 
 #### 📝 Anotai! *(Repositório Privado 🔒)*
 
-> Plataforma SaaS de gestão de vendas no **fiado e contas a receber** em desenvolvimento para pequenos e médios comércios, construída com Java, Spring Boot e arquitetura de microsserviços. O sistema digitaliza o tradicional caderninho de fiado, oferecendo controle de limite de crédito, rastreabilidade de pagamentos parciais/totais, visão em tempo real do saldo devedor de cada cliente e **recursos de Inteligência Artificial (em fase de desenvolvimento)** — reduzindo a inadimplência e dando previsibilidade ao fluxo de caixa do lojista.
+> Plataforma SaaS de gestão de vendas no **fiado e contas a receber** em desenvolvimento para pequenos e médios comércios, construída com Java, Spring Boot e arquitetura de microsserviços. O sistema digitaliza o tradicional caderninho de fiado, oferecendo controle de limite de crédito, rastreabilidade de pagamentos parciais/totais, visão em tempo real do saldo devedor de cada cliente e **recursos de Inteligência Artificial** — reduzindo a inadimplência e dando previsibilidade ao fluxo de caixa do lojista.
 
 - **Arquitetura de Microsserviços & Multi-Tenancy:** Serviços independentes e desacoplados (`api_cadastro_anotai` e `api_anotai_financeiro`) com segregação lógica de dados por `estabelecimentoId` e `clienteId`, permitindo que múltiplos comércios operem com segurança na mesma plataforma.
 - **Segurança & Contrato de API (DTO Pattern):** Padronização de entrada e saída com Java `Record` (Request/Response DTOs) e validações rigorosas para blindagem de dados sensíveis e controle da serialização JSON.
