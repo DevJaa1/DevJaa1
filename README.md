@@ -19,14 +19,16 @@
 
 ### 🚀 Projetos em Destaque
 
-#### 📦 [Sistema de Gerenciamento de Estoque](https://github.com/DevJaa1/GerenciadorEstoque)
-> Aplicação para controle completo de produtos, categorias e movimentações de estoque.
+#### 📦 [Gerenciador de Estoque](https://github.com/DevJaa1/GerenciadorEstoque)
 
-* **API RESTful & CRUD:** Desenvolvida em **Spring Boot** com mapeamento completo das rotas HTTP para gerenciamento das entidades.
-* **Persistência & Nuvem:** Modelagem inicial em **H2** e **PostgreSQL**, com processo de migração configurado para armazenamento em nuvem.
-* **Interface & Testes:** Tela de login desenvolvida em **JavaFX** integrada ao banco, com rotas 100% testadas e validadas no **Postman**.
-* **Tecnologias:** `Java` `Spring Boot` `PostgreSQL` `JavaFX` `Postman` `Git`
+> Sistema de gerenciamento de estoque em desenvolvimento e implementação para uma **farmácia veterinária**, desenvolvido com Java e Spring Boot, utilizando arquitetura de microsserviços (Microservices Architecture). O projeto tem como objetivo otimizar o controle e a organização dos processos internos do estabelecimento, oferecendo uma solução para o gerenciamento de produtos, fornecedores, usuários e movimentações de estoque.
 
+- **Arquitetura de Microsserviços:** Estrutura distribuída composta por serviços independentes, organizados de acordo com suas responsabilidades de negócio.
+- **API Gateway:** Ponto central de entrada da aplicação, responsável pelo roteamento e direcionamento das requisições aos microsserviços.
+- **Service Discovery:** Servidor de descoberta responsável pelo registro e localização dinâmica dos microsserviços.
+- **Microsserviços de Negócio:** Separação das funcionalidades em serviços específicos para gerenciamento de usuários, produtos e fornecedores.
+- **Aplicação no Segmento Veterinário:** Solução desenvolvida para atender às necessidades operacionais de uma farmácia veterinária, com foco na organização e no controle de estoque.
+- **Tecnologias:** `Java` `Spring Boot` `Spring Cloud` `API Gateway` `Eureka Discovery Server` `Microservices` `REST APIs` `Git` `GitHub`
 ---
 
 ## 🛠️ Tech Stack
